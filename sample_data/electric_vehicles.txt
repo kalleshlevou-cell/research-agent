@@ -1,0 +1,10 @@
+# The Electric Vehicle (EV) Revolution
+
+## Market Growth
+Electric vehicle sales reached 14 million units in 2023, representing 18% of all cars sold globally. Norway leads in EV adoption, with 82% of new car sales being fully electric. China remains the world's largest market for both EV production and consumption [src-7].
+
+## Solid-State Batteries
+Automakers like Toyota and Volkswagen are investing heavily in solid-state battery technology. These batteries replace liquid electrolytes with solid materials, offering higher energy density and faster charging times (10-80% in under 10 minutes). Commercial production is expected by 2027 [src-7].
+
+## Infrastructure
+The lack of public fast-chargers remains the primary barrier to mass adoption. The "Tesla North American Charging Standard" (NACS) has been adopted by Ford, GM, and Rivian, moving the industry toward a unified charging ecosystem in North America [src-7].

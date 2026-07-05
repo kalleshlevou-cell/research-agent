@@ -1,0 +1,10 @@
+# Global Renewable Energy Trends 2024
+
+## Solar Energy Overview
+Solar photovoltaic (PV) capacity has seen exponential growth over the last decade. In 2023, solar power accounted for 75% of new renewable energy capacity added globally. The average cost of solar energy has dropped by 89% since 2010, making it the cheapest source of electricity in many regions [src-4].
+
+## Wind Energy
+Offshore wind projects are expanding into deeper waters using floating turbine technology. As of 2024, the United Kingdom and China remain leaders in total installed offshore wind capacity. Cumulative global wind capacity reached 1 Terawatt (TW) in 2023, a significant milestone for the industry [src-4].
+
+## Energy Storage
+Battery storage systems are critical for managing intermittency. Lithium-iron-phosphate (LFP) batteries are increasingly preferred over nickel-manganese-cobalt (NMC) chemistries for stationary storage due to lower costs and better thermal stability. Global battery storage capacity is projected to double every two years through 2030 [src-4].

@@ -1,0 +1,10 @@
+# Quantum Computing: Current State and Future Outlook
+
+## Quantum Supremacy
+In 2019, Google's Sycamore processor achieved "quantum supremacy" by performing a calculation in 200 seconds that would take a classical supercomputer 10,000 years. Since then, IBM has released its 1,121-qubit "Condor" processor, pushing the boundaries of superconducting qubit technology [src-5].
+
+## Error Correction
+The primary challenge in quantum computing is "decoherence"—the loss of quantum information due to environmental noise. Researchers are developing Logical Qubits, which use many physical qubits to form a single, error-corrected qubit. In 2024, Microsoft and Quantinuum demonstrated a breakthrough in logical qubit reliability with an error rate 800 times better than physical qubits [src-5].
+
+## Potential Applications
+Quantum algorithms like Shor's algorithm could potentially break modern RSA encryption. However, they also offer immense promise in material science, allowing for the simulation of complex molecules to discover new superconductors and carbon-capture materials [src-5].

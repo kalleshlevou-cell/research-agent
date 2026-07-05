@@ -1,0 +1,43 @@
+# Research Agent – Sample Question Set
+# Lines starting with # are comments and will be skipped.
+
+# Climate questions
+How much has global temperature risen above pre-industrial levels?
+What are the primary drivers of sea-level rise?
+What was the record global CO₂ emission level and when was it reached?
+
+# AI questions
+What did GPT-4 score on the Bar Examination and when was it released?
+How is AI being used in healthcare?
+What economic impact does McKinsey attribute to generative AI?
+
+# Space questions
+What is NASA's Artemis program and what is its goal?
+What achievements has the Ingenuity helicopter made on Mars?
+How far away can the James Webb Space Telescope observe?
+
+# Cross-domain question
+What technologies might help address climate change according to the sources?
+
+# Out-of-scope question (tests insufficient-context handling)
+What is the population of Tokyo as of 2024?
+
+# Renewable Energy
+What percentage of new renewable capacity was solar in 2023?
+What are the benefits of LFP batteries over NMC?
+
+# Quantum Computing
+What is quantum supremacy and who achieved it first?
+How much better are logical qubits compared to physical ones in 2024?
+
+# Marine Biology
+What percentage of marine life do coral reefs support?
+How much plastic enters the ocean annually?
+
+# Electric Vehicles
+Which country leads in EV adoption as of 2023?
+What is the primary benefit of solid-state batteries?
+
+# Genomics
+What was the first CRISPR-based therapy approved for?
+How much does whole-genome sequencing cost now?

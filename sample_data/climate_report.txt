@@ -1,0 +1,38 @@
+TITLE: Global Climate Change – Key Findings 2024
+SOURCE: Sample Research Corpus
+
+## 1. Temperature Trends
+
+Global average surface temperature has risen approximately 1.1 °C above
+pre-industrial levels as of 2023, according to multiple independent datasets
+compiled by NASA and NOAA. The past decade (2013–2023) is the warmest on record.
+Arctic warming is occurring at more than twice the global average rate,
+a phenomenon known as Arctic amplification.
+
+## 2. Sea-Level Rise
+
+Sea levels have risen roughly 20 cm since 1900, with the rate accelerating in
+recent decades. Satellite data since 1993 shows an average rise of 3.7 mm/year.
+The primary drivers are thermal expansion of ocean water (about 40% of the
+observed rise) and melting of glaciers and ice sheets (about 60%).
+
+## 3. Extreme Weather Events
+
+The frequency and intensity of heat waves, heavy precipitation events, and
+tropical cyclones have increased. The 2021 Pacific Northwest heat dome caused
+temperatures to exceed 49 °C in some Canadian locations. Economic losses from
+climate-related disasters reached USD 280 billion globally in 2022.
+
+## 4. Carbon Emissions
+
+Global CO₂ emissions from fossil fuels reached a record 36.8 billion tonnes in
+2023. The energy sector accounts for approximately 73% of all greenhouse gas
+emissions. China is the largest single emitter (31%), followed by the United
+States (14%) and the European Union (8%).
+
+## 5. Mitigation Targets
+
+The Paris Agreement target is to limit warming to 1.5 °C above pre-industrial
+levels. Current national pledges, if fully implemented, would limit warming to
+approximately 2.5–2.9 °C by 2100. Renewable energy capacity additions hit a
+record 295 GW in 2022, with solar PV accounting for the majority.

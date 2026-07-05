@@ -1,0 +1,10 @@
+# Modern Genomics and Biotechnology
+
+## CRISPR-Cas9
+The CRISPR-Cas9 gene-editing tool has revolutionized medicine. In late 2023, the first CRISPR-based therapy, "Casgevy," was approved for the treatment of sickle cell disease and beta-thalassemia. This marks the beginning of the era of permanent genetic cures [src-8].
+
+## Personalized Medicine
+Whole-genome sequencing now costs less than $200 and takes under 24 hours. This allows doctors to tailor treatments based on a patient's genetic profile, particularly in oncology, where "liquid biopsies" can detect cancer DNA in the blood long before tumors appear on scans [src-8].
+
+## Synthetic Biology
+Scientists have successfully created "synthetic cells" with minimal genomes and used DNA as a high-density data storage medium. One gram of DNA can theoretically store 215 petabytes of data with a lifespan of thousands of years [src-8].

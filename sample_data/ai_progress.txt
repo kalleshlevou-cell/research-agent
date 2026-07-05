@@ -1,0 +1,41 @@
+TITLE: Artificial Intelligence – Progress and Challenges
+SOURCE: Sample Research Corpus
+
+## 1. Large Language Models
+
+Large language models (LLMs) such as GPT-4, Claude, and Gemini have demonstrated
+remarkable capabilities in text generation, summarisation, coding assistance,
+and reasoning tasks. GPT-4, released by OpenAI in March 2023, scored in the 90th
+percentile on the Uniform Bar Examination. These models are trained on trillions
+of tokens and have hundreds of billions of parameters.
+
+## 2. Multimodal AI
+
+Modern AI systems can process and generate text, images, audio, and video.
+OpenAI's GPT-4V can analyse images and answer questions about them. Google's
+Gemini was designed from the ground up as a multimodal model. Text-to-image
+models like DALL-E 3 and Stable Diffusion can produce photorealistic images
+from text prompts.
+
+## 3. AI in Healthcare
+
+AI-assisted diagnostic tools have achieved dermatologist-level accuracy in
+detecting certain skin cancers from photographs. DeepMind's AlphaFold2 predicted
+the 3D structure of nearly all known proteins (~200 million), a breakthrough
+that is accelerating drug discovery. AI is being used to personalise radiotherapy
+treatment plans, reducing exposure to healthy tissue.
+
+## 4. Economic Impact
+
+McKinsey estimates that generative AI could add between USD 2.6 and 4.4 trillion
+annually to the global economy. The AI software market is projected to exceed
+USD 1 trillion by 2030. Job displacement concerns are significant: approximately
+300 million jobs globally have tasks that could be automated by AI, though new
+roles are also being created.
+
+## 5. Safety and Alignment
+
+Alignment research focuses on ensuring AI systems pursue goals intended by their
+designers. Key challenges include reward hacking, distributional shift, and
+emergent behaviours in large models. The EU AI Act, adopted in 2024, classifies
+AI systems by risk and imposes strict obligations on high-risk applications.

@@ -1,0 +1,41 @@
+TITLE: Space Exploration – Recent Developments
+SOURCE: Sample Research Corpus
+
+## 1. Artemis Program
+
+NASA's Artemis program aims to return humans to the Moon by 2026, with the
+first crewed lunar orbit (Artemis II) planned for 2025. The Space Launch System
+(SLS) rocket, the most powerful ever flown, completed its first test flight
+(Artemis I) in November 2022. The Orion capsule carried a mannequin crew on a
+25-day lunar fly-by mission reaching a maximum distance of 432,210 km from Earth.
+
+## 2. Commercial Space
+
+SpaceX's Starship, designed to carry up to 100 people to Mars, completed its
+first fully integrated flight test in April 2023. The Starship is fully
+reusable; its Super Heavy booster is propelled by 33 Raptor engines producing
+over 74 MN of thrust. Blue Origin, Virgin Galactic, and Rocket Lab are
+developing competing launch vehicles.
+
+## 3. Mars Missions
+
+NASA's Perseverance rover, which landed on Mars in February 2021, has collected
+23 rock core samples that are expected to be returned to Earth in the 2030s via
+the Mars Sample Return mission. The Ingenuity helicopter, deployed by
+Perseverance, made over 70 flights on Mars, the first powered aircraft flights
+on another planet.
+
+## 4. James Webb Space Telescope
+
+JWST, launched on 25 December 2021, is the largest and most powerful space
+telescope ever deployed. It observes primarily in the infrared spectrum and can
+see objects over 13.6 billion light-years away. JWST has provided unprecedented
+images of galaxies in the early universe and detected water vapour in the
+atmosphere of exoplanet WASP-39b.
+
+## 5. Space Economy
+
+The global space economy was valued at USD 546 billion in 2022. Satellite
+services (communications, Earth observation, navigation) account for the
+majority. The number of active satellites exceeded 7,000 in 2023, largely driven
+by SpaceX's Starlink megaconstellation with over 4,000 satellites.
