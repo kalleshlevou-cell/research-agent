@@ -129,6 +129,12 @@ All 16 tests run locally without an API key:
 python -m pytest tests/ -v
 ```
 
+### Evaluation Report
+
+A full batch evaluation across all 20+ sample questions has been pre-generated to demonstrate the agent's accuracy and citation reliability.
+
+- [**View Evaluation Report (Markdown)**](evaluation_report.md)
+
 ---
 
 ## Project Structure
