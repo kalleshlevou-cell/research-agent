@@ -44,7 +44,8 @@ def chunk_document(doc: SourceDocument,
     idx = 0
 
     while start < len(text):
-        if len(text[start:]) <= size:
+        is_final = len(text[start:]) <= size
+        if is_final:
             snippet = text[start:]
             end = len(text)
         else:
@@ -71,6 +72,11 @@ def chunk_document(doc: SourceDocument,
             )
         )
         idx += 1
+
+        # If this was the last chunk, stop — don't advance into overlap territory
+        if is_final:
+            break
+
         # Advance by the actual amount consumed minus overlap
         start = max(start + 1, end - lap)
 
